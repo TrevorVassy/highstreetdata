@@ -143,6 +143,10 @@ footer .inner{display:flex;justify-content:space-between;align-items:center;gap:
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer a{color:var(--muted)}
 
+.thumb{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.ex-shot{grid-column:1/-1;margin:0}
+.ex-shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.ex-shot figcaption{font-size:14px;color:var(--muted);margin-top:10px}
 /* example cards */
 a.svc{text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease}
 a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
@@ -202,7 +206,7 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
     </button>
     <nav class="nav-links" id="navLinks">
       <a href="#services">Services</a>
-      <a href="examples.html">Examples</a>
+      <a href="examples.html">What I build</a>
       <a href="#process">How it works</a>
       <a href="#about">About</a>
       <a class="btn btn-ink" href="#contact" style="min-height:42px;padding:10px 20px">Book a call</a>
@@ -258,23 +262,26 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
     <div class="inner">
       <div class="head">
         <div>
-          <div class="tag">// examples</div>
+          <div class="tag">// what I build</div>
           <h2 id="examples-h">What this looks like in a real business.</h2>
         </div>
-        <p>Three common problems I fix for small businesses. Tap one to see how it works.</p>
+        <p>Three common problems I fix for small businesses, shown with sample dashboards. Tap one to see how it works.</p>
       </div>
       <div class="services three">
         <a class="svc" href="examples.html#weekly-report">
+          <img class="thumb" src="img/sample-weekly-report.png" alt="Sample weekly sales summary with total sales, orders, a sales-by-day chart and top sellers" width="2400" height="1500" loading="lazy">
           <h3>The weekly report that builds itself</h3>
           <p>Stop exporting and combining spreadsheets every Monday.</p>
           <span class="more">See the example →</span>
         </a>
         <a class="svc" href="examples.html#inventory">
+          <img class="thumb" src="img/sample-inventory.png" alt="Sample inventory dashboard listing items to reorder, running low or healthy" width="2400" height="1500" loading="lazy">
           <h3>Inventory that tells you what to reorder</h3>
           <p>Counts in one place, with low stock flagged for you.</p>
           <span class="more">See the example →</span>
         </a>
         <a class="svc" href="examples.html#numbers-match">
+          <img class="thumb" src="img/sample-reconciliation.png" alt="Sample comparison of register, accounting and spreadsheet totals with two mismatches flagged" width="2400" height="1500" loading="lazy">
           <h3>Numbers that finally match</h3>
           <p>One version of the truth across your POS, books and sheets.</p>
           <span class="more">See the example →</span>

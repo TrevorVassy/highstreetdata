@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Examples | High Street Data</title>
-<meta name="description" content="Examples of what High Street Data builds for small businesses: automatic weekly reports, inventory that flags reorders, and numbers that finally match across your tools.">
+<title>What I build | High Street Data</title>
+<meta name="description" content="What High Street Data builds for small businesses: automatic weekly reports, inventory that flags reorders, and numbers that finally match across your tools.">
 <meta name="theme-color" content="#F4F2EC">
 <link rel="canonical" href="https://highstreetdata.com/examples.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High Street Data">
-<meta property="og:title" content="Examples | High Street Data">
+<meta property="og:title" content="What I build | High Street Data">
 <meta property="og:description" content="Real-world examples of reports, inventory and data fixes for small businesses in the Merrimack Valley, MA.">
 <meta property="og:url" content="https://highstreetdata.com/examples.html">
 <meta property="og:image" content="https://highstreetdata.com/og-image.png">
@@ -140,6 +140,10 @@ footer .inner{display:flex;justify-content:space-between;align-items:center;gap:
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer a{color:var(--muted)}
 
+.thumb{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.ex-shot{grid-column:1/-1;margin:0}
+.ex-shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.ex-shot figcaption{font-size:14px;color:var(--muted);margin-top:10px}
 /* example cards */
 a.svc{text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease}
 a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
@@ -199,7 +203,7 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
     </button>
     <nav class="nav-links" id="navLinks">
       <a href="index.html#services">Services</a>
-      <a href="examples.html">Examples</a>
+      <a href="examples.html">What I build</a>
       <a href="index.html#process">How it works</a>
       <a href="index.html#about">About</a>
       <a class="btn btn-ink" href="#contact" style="min-height:42px;padding:10px 20px">Book a call</a>
@@ -210,9 +214,9 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
 <main id="top">
   <section class="page-head wrap">
     <div class="inner">
-      <div class="tag">// examples</div>
-      <h1>What this looks like in a real business.</h1>
-      <p>Three problems I see all the time in small businesses, and how I fix them. These are typical setups, not named client projects.</p>
+      <div class="tag">// what I build</div>
+      <h1>What I build, and what it looks like.</h1>
+      <p>Three problems I see all the time in small businesses, and how I fix them. The dashboards and reports below use made-up sample data for a fictional shop. These are typical setups, not named client projects.</p>
     </div>
   </section>
 
@@ -230,6 +234,10 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
           <div><h3>What I build</h3><p>A scheduled job that pulls the numbers overnight, combines them and checks them for gaps or duplicates, then produces the finished report.</p></div>
           <div><h3>What you get</h3><p>The report is waiting in your inbox or a shared folder before you start your day. Nobody copies and pastes anything.</p></div>
         </div>
+              <figure class="ex-shot">
+          <img src="img/sample-weekly-report.png" alt="Sample weekly sales summary with total sales, orders, a sales-by-day chart and top sellers" width="2400" height="1500" loading="lazy">
+          <figcaption>Sample data for a fictional shop, for illustration.</figcaption>
+        </figure>
       </article>
 
       <article class="ex" id="inventory">
@@ -243,6 +251,10 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
           <div><h3>What I build</h3><p>One place that tracks what you have and how fast it sells, with a simple rule for what counts as "running low."</p></div>
           <div><h3>What you get</h3><p>A short list each week of what to reorder and how much, and a clear view of what's sitting on the shelf not selling.</p></div>
         </div>
+              <figure class="ex-shot">
+          <img src="img/sample-inventory.png" alt="Sample inventory dashboard listing items to reorder, running low or healthy" width="2400" height="1500" loading="lazy">
+          <figcaption>Sample data for a fictional shop, for illustration.</figcaption>
+        </figure>
       </article>
 
       <article class="ex" id="numbers-match">
@@ -256,6 +268,10 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
           <div><h3>What I build</h3><p>A pipeline that brings those sources into one place, lines them up and flags exactly where they disagree.</p></div>
           <div><h3>What you get</h3><p>One trusted set of numbers, plus a list of mismatches to fix at the source instead of rediscovering them every month.</p></div>
         </div>
+              <figure class="ex-shot">
+          <img src="img/sample-reconciliation.png" alt="Sample comparison of register, accounting and spreadsheet totals with two mismatches flagged" width="2400" height="1500" loading="lazy">
+          <figcaption>Sample data for a fictional shop, for illustration.</figcaption>
+        </figure>
       </article>
 
       <p class="note">Have something different in mind? Most real projects mix a few of these. Tell me what's eating your week and we'll figure out the simplest fix.</p>
