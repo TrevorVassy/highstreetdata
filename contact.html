@@ -144,6 +144,7 @@ footer a{color:var(--muted)}
 .ex-shot{grid-column:1/-1;margin:0}
 .ex-shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .ex-shot figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.home-top{display:none;margin-left:auto;margin-right:14px;color:var(--ink);font-weight:600;text-decoration:none;padding:10px 4px}
 /* example cards */
 a.svc{text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease}
 a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
@@ -176,6 +177,8 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
   .nav-links a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}
   .nav-links .btn{margin-top:14px}
   .menu-btn{display:grid}
+  .home-top{display:inline-block}
+  .nav-home{display:none}
   .ctas .btn{flex:1 1 100%}
   .services,.services.three,.steps,.fit,.ex{grid-template-columns:1fr}
   .contact{border-radius:22px}
@@ -216,11 +219,12 @@ a.svc:hover{transform:translateY(-3px);border-color:var(--signal)}
     <a class="brand" href="index.html" aria-label="High Street Data home">
       <span class="brand-mark">HS</span>High Street Data
     </a>
+    <a class="home-top" href="index.html">Home</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
     <nav class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
+      <a class="nav-home" href="index.html">Home</a>
       <a href="index.html#services">Services</a>
       <a href="examples.html">What I build</a>
       <a href="index.html#process">How it works</a>
